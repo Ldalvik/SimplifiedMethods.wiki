@@ -5,9 +5,9 @@ This will be the "how to" area of SimplifiedMethods. I will list how to use ever
 Remember that if you move the code for the methods into the file you are using the methods in, you can take away the file name at the beginning of each method, e.g.
 calling from another file
 
-      makeToast.makeToastLong(
+       makeToast.makeToastLong(
 in file
-      makeToastLong(
+       makeToastLong(
 
 ## Make Toast Long/Short
 
