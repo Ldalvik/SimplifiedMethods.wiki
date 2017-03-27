@@ -25,4 +25,7 @@ with
      }
 (no "https://" needed, it is supplied in the method.)
 
-## 
+## Open dialog
+
+      public void YourMethod(View v){
+           openDialog.
